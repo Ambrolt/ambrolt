@@ -2,18 +2,22 @@
 
 ## What the Product is in a few sentences
 
-AI-powered command center serving as _"extra hands"_ for roookie and veteran
-entrepreneurs alike.
+> "[OBE][1] without the extra hours"
 
-Help them all the way from sourcing, marketing, sales, maybe refunds, etc.
-Any business under the sun. _"Use your own tools"_ and Ambrolt integrates with
-them. Whether it's Shopee/Lazada or Google Sheets, it has the seller covered.
-Need to publish ads or pubmats to various social media platforms, and Ambrolt
-does it for them. Need to sell in a remote farm with no 4G/5G, it works offline
-and syncs later. Supports web (online-only), mobile, and desktop.
+- Professors focus on teaching, Ambrolt handles the paperworks.
+- Proper accreditation-level OBE has tons of paperwork, traceability, and evidence requirements
+  that are time-consuming, and even error prone. Ambrolt can act as _"extra hands"_.
+  - Ambrolt's AI can help create teaching and learning activities outlined in the syllabi.
+  - AI helps handle Spady's _"expanded opportunity"_ (personalized learning pathways), which is
+    too big a permutation to handle manually.
+  - AI and RAG handles the variations in files, even handwritten ones.
+- "Use your own tools" principle (office suite whether MS or Google, FOSS LMS e.g. Canvas / Moodle),
+  Ambrolt will integrate with them.
+  - It is not a MOOC, not an LMS, and definitely not a replacement for your AI subscription.
+  - It acts more like a glue or a command center, so users don't have to keep switching apps to get
+    work done.
 
-Papers, brochures, all chaotic and in different formats. Ambrolt's AI chops
-handle it all.
+[1]: https://emstudio.pro/blog/lesson-planning/outcome-based-education-meaning
 
 ## Tech Stack
 
